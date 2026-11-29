@@ -7,5 +7,6 @@ venv/
 *.zip
 *.pdf
 *.csv
+*.html
 .env
 graphs_commands_and_changes.md
