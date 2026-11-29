@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+*.zip
+*.pdf
+*.csv
+.env
+graphs_commands_and_changes.md
